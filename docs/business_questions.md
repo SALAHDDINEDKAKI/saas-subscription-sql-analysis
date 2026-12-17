@@ -1,4 +1,4 @@
-# Business Questions — SaaS Subscription Analytics
+# Business Questions, SaaS Subscription Analytics
 
 ## Project Context
 
@@ -25,14 +25,14 @@ customers are most valuable, and where is revenue being lost.
 ### 1. Data Quality Checks
 **Question:** Is the dataset internally consistent and free of structural errors?
 **Why it matters:** No analysis is trustworthy until the underlying data has been
-validated — this is the first thing any analyst does before drawing conclusions.
+validated, this is the first thing any analyst does before drawing conclusions.
 **Checks:** no cancellation dates preceding start dates; no payments referencing
 non-existent subscriptions.
 **File:** `sql/01_data_quality_checks.sql`
 
 ### 2. Monthly Recurring Revenue (MRR) Trend
 **Question:** How has predictable monthly revenue changed over time?
-**Why it matters:** MRR is the core health metric of any subscription business —
+**Why it matters:** MRR is the core health metric of any subscription business,
 the standard measure of growth used in board reports and investor updates.
 **Metric:** Sum of the monthly plan price for every subscription active during
 a given calendar month.
@@ -40,7 +40,7 @@ a given calendar month.
 
 ### 3. Monthly Churn Rate
 **Question:** What percentage of active customers cancel each month?
-**Why it matters:** Growth is only sustainable if churn is controlled — this
+**Why it matters:** Growth is only sustainable if churn is controlled, this
 metric is typically reported alongside MRR and is a frequent interview topic
 for analytics roles.
 **Metric:** Customers who canceled in a given month, divided by customers
@@ -52,7 +52,7 @@ active at the start of that month.
 are still active 1, 3, 6, and 12 months later?
 **Why it matters:** Aggregate churn rate hides whether retention is improving
 or worsening over time. Cohort analysis reveals whether newer customers are
-"stickier" than older ones — a key input to forecasting and product decisions.
+"stickier" than older ones, a key input to forecasting and product decisions.
 **File:** `sql/04_cohort_retention.sql`
 
 ### 5. Customer Lifetime Value (LTV) by Plan
@@ -91,6 +91,6 @@ Together, these questions move through a complete narrative:
 **Efficiency** (acquisition channel) → **Risk** (payment failures) →
 **Segmentation** (region)
 
-This structure is intentional — it mirrors how a real analytics function
+This structure is intentional, it mirrors how a real analytics function
 would be asked to report on a subscription business, rather than presenting
 a disconnected list of queries.
